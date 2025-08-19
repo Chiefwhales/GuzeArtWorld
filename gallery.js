@@ -1,15 +1,15 @@
 document.addEventListener("DOMContentLoaded", function () {
   // Array of image paths (update with your real filenames)
   const galleryImages = [
-    "images/Wedding/bride.jpg",
-    "images/Wedding/bride3.1.jpg",
-    "images/Wedding/bride2.jpg",
-    "images/Wedding/bridenGroom2.jpg",
-    "images/Wedding/bridenGroom3.jpg",
-    "images/Wedding/img_9984.jpg",
-    "images/Wedding/weddingdance.jpg",
-    "images/Wedding/bridesMaid2.jpg",
+    "images/Wedding/Bride.jpg",
+    "images/Wedding/Bride2.jpg",
+    "images/Wedding/WeddingDance.jpg",
+    "images/Wedding/Bride3.1.jpg",
+    "images/Wedding/BridenGroom2.jpg",
+    "images/Wedding/BridenGroom3.jpg",
     "images/Wedding/bridesMaid1.jpg",
+    "images/Wedding/BridesMaid2.jpg",
+    "images/Wedding/IMG_9984.jpeg",
     "images/Portraits/IMG_0169 (1).jpg",
     "images/Portraits/GAW Fashion  (49).jpg",
     "images/Portraits/GAW Fashion  (48).jpg",
