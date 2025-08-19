@@ -617,11 +617,11 @@ html {
     padding: 18px 3vw;
   }
   .about-photo {
-    height: 170px;
-    max-width: 130px;
+    height: 100px;
+    max-width: 250px;
   }
   .about-photo img {
-    height: 200px;
+    height: 320px;
   }
   .about-title {
     font-size: 1.09rem;
